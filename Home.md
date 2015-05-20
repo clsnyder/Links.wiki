@@ -1,6 +1,6 @@
 ###Blogs
 [GS](http://extragoodshit.phlap.net/)   
-[Charlie Stross](http://www.antipope.org/charlie/blog-static/)   
+[Charlie Stross](http://www.antipope.org/charlie/blog-static/){:target="_blank"}       
 [Hansleman](http://www.hanselman.com/blog/)   
 [Mac Sparky](http://www.macsparky.com/)   
 [Math](http://blog.tanyakhovanova.com/)   
@@ -13,8 +13,8 @@
 1. [[http://www.quora.com/home/][Quora]]
 1. [[http://astro.unl.edu/classaction/animations/coordsmotion/daylighthoursexplorer.html][Daylight Explorer]]
 * Entertainment
-1. [[http://www.pandora.com/#/][Pandora]]
-
+1. [[http://www.pandora.com/#/][Pandora]]   
+[a link](http://example.com){:target="_blank"}
 * Fitness
 1. [[http://slowgeek.com/pr/clsnyder][SlowGeek]]
 * Google
