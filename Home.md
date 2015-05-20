@@ -1,4 +1,4 @@
-##Blogs
+###Blogs
 [GS](http://extragoodshit.phlap.net/)   
 [Charlie Stross](http://www.antipope.org/charlie/blog-static/)   
 [Hansleman](http://www.hanselman.com/blog/)   
@@ -6,12 +6,9 @@
 [Math](http://blog.tanyakhovanova.com/)   
 [Wolfram](http://blog.wolfram.com/)  
 [Terpstra](http://brettterpstra.com/)
- 
 
-
-
-
-* Cool
+### Cool
+[Daylight Explorer](http://astro.unl.edu/classaction/animations/coordsmotion/daylighthoursexplorer.html)
 1. [[http://givemesomethingtoread.com/][Time Zones]]
 1. [[http://www.quora.com/home/][Quora]]
 1. [[http://astro.unl.edu/classaction/animations/coordsmotion/daylighthoursexplorer.html][Daylight Explorer]]
