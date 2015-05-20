@@ -32,7 +32,7 @@ http://www.twotorials.com/2012/04/sixty-two-minute-r-twotorials-now.html
 9. [[http://katiefloyd.me/][Katie Floyd]]
 10. [[http://blogs.wsj.com/numbersguy/][WSJ Numbers]]
 11. [[http://blog.tanyakhovanova.com/][T K Math]]
-12. [http://blog.wolfram.com/](Wolfram)
+12. [Wolfram](http://blog.wolfram.com/)
 13. [[http://eric-blue.com/][Eric Blue]]
 14. [[http://brettterpstra.com/][Terpstra]]
 
