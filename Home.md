@@ -1,40 +1,15 @@
-
-http://www.twotorials.com/2012/04/sixty-two-minute-r-twotorials-now.html
-
-##Links
-
-
-1. [Apple News](http://arstechnica.com/apple/)   
-####Blogs
-1. [GS](http://extragoodshit.phlap.net/)   
-1. [Steve Dekorte](http://dekorte.com/blog/)   
-1. [Bit 101](http://www.bit-101.com/blog/)   
-1. [Charlies Stross](http://www.antipope.org/charlie/blog-static/)   
-1. [Hansleman](http://www.hanselman.com/blog/)   
-1. [Mac Sparky](http://www.macsparky.com/)   
-1. [Dive into Mark](http://diveintomark.org/)   
+##Blogs
+[GS](http://extragoodshit.phlap.net/)   
+[Charlie Stross](http://www.antipope.org/charlie/blog-static/)   
+[Hansleman](http://www.hanselman.com/blog/)   
+[Mac Sparky](http://www.macsparky.com/)   
+[Math](http://blog.tanyakhovanova.com/)   
+[Wolfram](http://blog.wolfram.com/)  
+[Terpstra](http://brettterpstra.com/)
+ 
 
 
 
-
-####Apple
-1. [[http://arstechnica.com/apple/](Apple News)
-
-####Blogs
-1. [GS](http://extragoodshit.phlap.net)
-2. [[http://dekorte.com/blog/][Steve Dekorte]]
-3. [[http://www.bit-101.com/blog/][Bit 101]]
-4. [[http://www.antipope.org/charlie/blog-static/][Charlie Stross]]
-5. [[http://www.hanselman.com/blog/][Hanselman]]
-6. [[http://www.macsparky.com/][Macsparky]]
-7. [[http://diveintomark.org/][Dive into Mark]]
-8. [[http://emacs-fu.blogspot.com/][Emacs FU]]
-9. [[http://katiefloyd.me/][Katie Floyd]]
-10. [[http://blogs.wsj.com/numbersguy/][WSJ Numbers]]
-11. [[http://blog.tanyakhovanova.com/][T K Math]]
-12. [Wolfram](http://blog.wolfram.com/)
-13. [[http://eric-blue.com/][Eric Blue]]
-14. [[http://brettterpstra.com/][Terpstra]]
 
 * Cool
 1. [[http://givemesomethingtoread.com/][Time Zones]]
@@ -67,6 +42,7 @@ http://www.twotorials.com/2012/04/sixty-two-minute-r-twotorials-now.html
 3. [[http://en.akihabaranews.com/][Akihabara News]]
 4. [[http://newsmap.jp/][NewsMap]]
 5. [[http://thebrowser.com/][Browser]]
+1. [[http://arstechnica.com/apple/](Apple News)
    
 * Me
 1. [[http://clsnyder.com][Main]]
@@ -125,5 +101,6 @@ http://e.ggtimer.com/
 http://esr.ibiblio.org/
 
 ## New
-[Grav](http://getgrav.org/blog/developing-with-github-part-2)
-[R Conference Videos](http://www.rstats.nyc/)
+[Grav](http://getgrav.org/blog/developing-with-github-part-2)   
+[R Conference Videos](http://www.rstats.nyc/)   
+http://www.twotorials.com/2012/04/sixty-two-minute-r-twotorials-now.html    
