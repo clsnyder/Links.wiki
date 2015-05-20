@@ -124,5 +124,6 @@ http://ampersandampersand.tumblr.com/
 http://e.ggtimer.com/
 http://esr.ibiblio.org/
 
-
+## New
 [Grav](http://getgrav.org/blog/developing-with-github-part-2)
+[R Conference Videos](http://www.rstats.nyc/)
