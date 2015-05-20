@@ -1,6 +1,6 @@
 ###Blogs
 [GS](http://extragoodshit.phlap.net/)   
-[Charlie Stross](http://www.antipope.org/charlie/blog-static/){:target="_blank"}       
+[Charlie Stross](http://www.antipope.org/charlie/blog-static/)  
 [Hansleman](http://www.hanselman.com/blog/)   
 [Mac Sparky](http://www.macsparky.com/)   
 [Math](http://blog.tanyakhovanova.com/)   
@@ -14,9 +14,9 @@
 1. [[http://astro.unl.edu/classaction/animations/coordsmotion/daylighthoursexplorer.html][Daylight Explorer]]
 * Entertainment
 1. [[http://www.pandora.com/#/][Pandora]]   
-[a link](http://example.com){:target="_blank"}
+[a link](http://example.com)
 * Fitness
-1. [[http://slowgeek.com/pr/clsnyder][SlowGeek]]
+
 * Google
 1. [[https://mail.google.com/mail/?shva%3D1#inbox][GMail]]
 2. [[https://www.google.com/reader/view/?tab%3Dmy][GReader]]
@@ -42,11 +42,13 @@
 1. [[http://arstechnica.com/apple/](Apple News)
    
 * Me
+1. [SlowGeek](http://slowgeek.com/pr/clsnyder)    
 1. [[http://clsnyder.com][Main]]
 1. [[http://www.clswiki.clsnyder.com/][Wiki]]
 1. [[https://sites.google.com/site/clsnyder/][Google Site]]
 1. [[https://webmail.clsnyder.com/src/login.php][My Mail]]
 1. [[http://www.clsnyder.com/education/][Quizzes]]
+
 
 * Medical
 1. [[http://www.jpedsurg.org/][JPS]]
