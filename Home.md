@@ -1,3 +1,8 @@
+![](https://github.com/clsnyder/Links/blob/master/Background.jpg)
+
+
+
+
 ###Blogs
 [GS](http://extragoodshit.phlap.net/)   
 [Charlie Stross](http://www.antipope.org/charlie/blog-static/)  
