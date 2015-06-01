@@ -32,7 +32,8 @@
 [GFinance](http://www.google.com/finance)   
 [GBooks](http://books.google.com/books?uid%3D14215565351920914902&source%3Dgbs_lp_bookshelf_list)   
 [GScholar](http://scholar.google.com/schhp?hl%3Den&tab%3DTs)   
-[GTaxonomy](http://kathyschrock.net/googleblooms/)   
+[GTaxonomy](http://kathyschrock.net/googleblooms/)     
+[GBody](http://bodybrowser.googlelabs.com/body.html)        
 
 ###News   
 [Hacker News](http://news.ycombinator.com/)   
@@ -49,9 +50,8 @@
 [JPS](http://www.jpedsurg.org/)   
 [Seminars](http://www.sempedsurg.org/)   
 [PubMed](http://www.ncbi.nlm.nih.gov/pubmed/)   
-[Elsevier](http://ees.elsevier.com/jpedsurg/)   
-[GBody](http://bodybrowser.googlelabs.com/body.html)
-[ACSPBLS](https://acspbls.resiliencesoftware.com/case/view)
+[Elsevier](http://ees.elsevier.com/jpedsurg/)    
+[ACSPBLS](https://acspbls.resiliencesoftware.com/case/view)    
 [Pediatrics](http://pediatrics.aappublications.org/?nfstatus=200&nftoken=2e3f650d-1b44-4c13-bf93-c4a8935888a3&nfstatusdescription=SUCCESS%3a+Login+worked)   
 
 ###Social
