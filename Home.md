@@ -34,34 +34,29 @@
 [GScholar](http://scholar.google.com/schhp?hl%3Den&tab%3DTs)   
 [GTaxonomy](http://kathyschrock.net/googleblooms/)   
 
-###News  
-1. [[http://news.ycombinator.com/][Hacker News]]
-2. [[http://www.clswiki.clsnyder.com/][My Wiki]] 
-3. [[http://en.akihabaranews.com/][Akihabara News]]
-4. [[http://newsmap.jp/][NewsMap]]
-5. [[http://thebrowser.com/][Browser]]
-1. [[http://arstechnica.com/apple/](Apple News)
+###News   
+[Hacker News](http://news.ycombinator.com/)   
+[NewsMap](http://newsmap.jp/)    
+[Ars Technica](http://arstechnica.com/apple/)   
    
-* Me
-1. [SlowGeek](http://slowgeek.com/pr/clsnyder)    
-1. [[http://clsnyder.com][Main]]
-1. [[http://www.clswiki.clsnyder.com/][Wiki]]
-1. [[https://sites.google.com/site/clsnyder/][Google Site]]
-1. [[https://webmail.clsnyder.com/src/login.php][My Mail]]
-1. [[http://www.clsnyder.com/education/][Quizzes]]
+###Me    
+[CLS Main](http://clsnyder.com)   
+[Wiki](http://www.clswiki.clsnyder.com/)    
+[Google Site](https://sites.google.com/site/clsnyder/)    
+[CLS Mail](https://webmail.clsnyder.com/src/login.php)   
+  
+###Medical   
+[JPS](http://www.jpedsurg.org/)   
+[Seminars](http://www.sempedsurg.org/)   
+[PubMed](http://www.ncbi.nlm.nih.gov/pubmed/)   
+[Elsevier](http://ees.elsevier.com/jpedsurg/)   
+[GBody](http://bodybrowser.googlelabs.com/body.html)
+[ACSPBLS](https://acspbls.resiliencesoftware.com/case/view)
+[Pediatrics](http://pediatrics.aappublications.org/?nfstatus=200&nftoken=2e3f650d-1b44-4c13-bf93-c4a8935888a3&nfstatusdescription=SUCCESS%3a+Login+worked)   
 
-
-* Medical
-1. [[http://www.jpedsurg.org/][JPS]]
-2. [[http://www.sempedsurg.org/][Seminars]]
-3. [[http://www.ncbi.nlm.nih.gov/pubmed/][PubMed]]
-4. [[http://ees.elsevier.com/jpedsurg/][Elsevier]]
-5. [[http://bodybrowser.googlelabs.com/body.html][Google Body]]
-6. [[http://aapgrandrounds.aappublications.org/current.dtl][AAP GR]]
-7. [[https://acspbls.resiliencesoftware.com/case/view][ACSPBLS]]
-* Social
-1. [[http://twitter.com][Twitter]]
-1. [[http://www.facebook.com/home.php][Facebook]]
+###Social
+[Twitter](http://twitter.com)   
+[Facebook](http://www.facebook.com/home.php)    
 
 * Storage
 1. [[http://cid-45fa61939d8a8cff.skydrive.live.com/home.aspx][SkyDrive]]
