@@ -94,6 +94,7 @@ http://ampersandampersand.tumblr.com/
 [[http://www.memorizenow.com/][Memorize now]]
 http://e.ggtimer.com/
 http://esr.ibiblio.org/
+https://www.quora.com/What-are-all-the-Jeff-Dean-facts
 
 ## New
 [Grav](http://getgrav.org/blog/developing-with-github-part-2)   
