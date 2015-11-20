@@ -67,7 +67,9 @@
 * Tech  
 1. [[http://www.bit-101.com/blog/][Bit 101]]
 2. [[http://usesthis.com/][Setup]]
+
 [Hacker Med News](http://www.hackermed.com/hot)
+
 4. [[http://sachachua.com/blog/][Sacha]]
 5. [[http://www.techmeme.com/][TechMeme]]
 6. [[http://www.physorg.com/][PhysOrg]]
